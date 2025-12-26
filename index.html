@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="./styl.css">
+  <script src="./script.js"></script>
+</head>
+
+<body onload="generateRandomQuotes()">
+  <aside>
+    <div>
+      <img src="./imges/icons/icons-dashboard.png" alt="icons">
+      <span>Dashboard</span>
+    </div>
+    <ul>
+      <li>
+        <a href="#">
+          <img src="./imges/icons/random.png" alt="random">
+          <span>Random Quote</span>
+        </a>
+      </li>
+      <li>
+        <a href="#" class="active">
+          <img src="./imges/icons/time.png" alt="time">
+          <span>Pomodotime</span>
+        </a>
+      </li>
+      <li>
+        <a href="#">
+          <img src="./imges/icons/to do.png" alt="to do">
+          <span>Todo</span>
+        </a>
+      </li>
+      <li>
+        <a href="#">
+          <img src="./imges/icons/habit.png" alt="habit">
+          <span>Habit</span>
+        </a>
+      </li>
+    </ul>
+  </aside>
+
+  <main>
+    <div class="container">
+      <img src="./imges/backgraund/110.jpeg" alt="">
+      <div>
+        <h2 id="quote-author"></h2>
+        <p id="quote-text"></p>
+        <a href="#" onclick="generateRandomQuotes()">Click for a new Quote</a>
+      </div>
+    </div>
+  </main>
+
+</body>
+
+</html>
